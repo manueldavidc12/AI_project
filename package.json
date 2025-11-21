@@ -1,0 +1,14 @@
+{
+  "name": "landing-page-ab-testing",
+  "version": "1.0.0",
+  "description": "Multi-version landing page with A/B testing support",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

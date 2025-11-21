@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operations Audit & Automation | Find What's Costing You</title>
+  <meta name="description" content="4-week operations audit that shows you exactly which inefficiencies are costing you money and what to fix first.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Version Switcher (hidden in production, visible in dev) -->
+  <div id="version-switcher" class="version-switcher">
+    <div class="switcher-toggle">⚙️</div>
+    <div class="switcher-panel">
+      <h3>Test Variants</h3>
+      <div class="switcher-section">
+        <label>Design:</label>
+        <select id="design-select">
+          <option value="modern">Modern Minimal</option>
+          <option value="bold">Bold & Punchy</option>
+        </select>
+      </div>
+      <div class="switcher-section">
+        <label>Language:</label>
+        <select id="language-select">
+          <option value="en">English</option>
+          <option value="es">Español</option>
+        </select>
+      </div>
+      <button id="reset-btn">Reset to Default</button>
+    </div>
+  </div>
+
+  <!-- Main Content Container -->
+  <div id="app"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
